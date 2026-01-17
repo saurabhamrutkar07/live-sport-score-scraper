@@ -1,0 +1,284 @@
+[
+  {
+    "timestamp": "2026-01-04T08:36:05.264700+00:00",
+    "sport": "basketball",
+    "country": "ASIA",
+    "league": "EASL",
+    "season": "2025/26",
+    "home_team": "Macau Black Bears",
+    "away_team": "Taoyuan Pauian Pilots",
+    "match_start_time_UTC": "2026-01-04T07:10:00+00:00",
+    "match_period": "4TH QUARTER",
+    "status": "live",
+    "match_url": "https://www.flashscore.com/match/basketball/macau-black-bears-CSvLom7L/taoyuan-pauian-pilots-W0A1QsV7/?mid=tvM3hjwe",
+    "score": {
+      "current": {
+        "home": 67,
+        "away": 79
+      },
+      "periods": {
+        "q1": {
+          "home": 21,
+          "away": 24
+        },
+        "q2": {
+          "home": 15,
+          "away": 17
+        },
+        "q3": {
+          "home": 21,
+          "away": 22
+        },
+        "q4": {
+          "home": 10,
+          "away": 16
+        }
+      },
+      "halves": {
+        "first_half": {
+          "home": 36,
+          "away": 41
+        },
+        "second_half": {
+          "home": 31,
+          "away": 38
+        }
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-04T08:37:54.289044+00:00",
+    "sport": "basketball",
+    "country": "AUSTRALIA",
+    "league": "WNBL WOMEN",
+    "season": "2025/26",
+    "home_team": "Adelaide Lightning W",
+    "away_team": "Townsville W",
+    "match_start_time_UTC": "2026-01-04T07:30:00+00:00",
+    "match_period": "3RD QUARTER",
+    "status": "live",
+    "match_url": "https://www.flashscore.com/match/basketball/adelaide-lightning-vaBRNKxU/townsville-823Es2hb/?mid=xAceyQZa",
+    "score": {
+      "current": {
+        "home": 27,
+        "away": 53
+      },
+      "periods": {
+        "q1": {
+          "home": 17,
+          "away": 24
+        },
+        "q2": {
+          "home": 10,
+          "away": 20
+        },
+        "q3": {
+          "home": 0,
+          "away": 9
+        },
+        "q4": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "halves": {
+        "first_half": {
+          "home": 27,
+          "away": 44
+        },
+        "second_half": {
+          "home": 0,
+          "away": 9
+        }
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-04T08:38:26.438229+00:00",
+    "sport": "basketball",
+    "country": "JAPAN",
+    "league": "B2.LEAGUE",
+    "season": "2025/26",
+    "home_team": "Shizuoka",
+    "away_team": "Kagoshima Rebnise",
+    "match_start_time_UTC": "2026-01-04T07:05:00+00:00",
+    "match_period": "4TH QUARTER",
+    "status": "live",
+    "match_url": "https://www.flashscore.com/match/basketball/kagoshima-rebnise-f3rJ5OWk/shizuoka-dCcvTmw0/?mid=ljGWkozA",
+    "score": {
+      "current": {
+        "home": 64,
+        "away": 69
+      },
+      "periods": {
+        "q1": {
+          "home": 21,
+          "away": 29
+        },
+        "q2": {
+          "home": 17,
+          "away": 19
+        },
+        "q3": {
+          "home": 26,
+          "away": 21
+        },
+        "q4": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "halves": {
+        "first_half": {
+          "home": 38,
+          "away": 48
+        },
+        "second_half": {
+          "home": 26,
+          "away": 21
+        }
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-04T08:38:46.020328+00:00",
+    "sport": "basketball",
+    "country": "SOUTH KOREA",
+    "league": "KBL",
+    "season": "2025/26",
+    "home_team": "Anyang JungKwanJang",
+    "away_team": "KCC Egis",
+    "match_start_time_UTC": "2026-01-04T07:30:00+00:00",
+    "match_period": "HALF TIME",
+    "status": "live",
+    "match_url": "https://www.flashscore.com/match/basketball/anyang-jungkwanjang-E7zW2PzK/kcc-egis-zHyS35LD/?mid=fo8yQNy0",
+    "score": {
+      "current": {
+        "home": 34,
+        "away": 35
+      },
+      "periods": {
+        "q1": {
+          "home": 22,
+          "away": 15
+        },
+        "q2": {
+          "home": 12,
+          "away": 20
+        },
+        "q3": {
+          "home": 0,
+          "away": 0
+        },
+        "q4": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "halves": {
+        "first_half": {
+          "home": 34,
+          "away": 35
+        },
+        "second_half": {
+          "home": 0,
+          "away": 0
+        }
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-04T08:39:12.529239+00:00",
+    "sport": "basketball",
+    "country": "TAIWAN",
+    "league": "TPBL",
+    "season": "2025/26",
+    "home_team": "Kaohsiung Aquas",
+    "away_team": "New Taipei Kings",
+    "match_start_time_UTC": "2026-01-04T06:30:00+00:00",
+    "match_period": "4TH QUARTER",
+    "status": "live",
+    "match_url": "https://www.flashscore.com/match/basketball/kaohsiung-aquas-WWr6y8w9/new-taipei-kings-pp8kTqok/?mid=KKBOrJUO",
+    "score": {
+      "current": {
+        "home": 94,
+        "away": 111
+      },
+      "periods": {
+        "q1": {
+          "home": 32,
+          "away": 29
+        },
+        "q2": {
+          "home": 22,
+          "away": 32
+        },
+        "q3": {
+          "home": 15,
+          "away": 21
+        },
+        "q4": {
+          "home": 25,
+          "away": 29
+        }
+      },
+      "halves": {
+        "first_half": {
+          "home": 54,
+          "away": 61
+        },
+        "second_half": {
+          "home": 40,
+          "away": 50
+        }
+      }
+    }
+  },
+  {
+    "timestamp": "2026-01-04T08:39:41.068028+00:00",
+    "sport": "basketball",
+    "country": "TAIWAN",
+    "league": "WSBL WOMEN",
+    "season": "2025/26",
+    "home_team": "Taiyuan W",
+    "away_team": "Cathay Life W",
+    "match_start_time_UTC": "2026-01-04T07:00:00+00:00",
+    "match_period": "4TH QUARTER",
+    "status": "live",
+    "match_url": "https://www.flashscore.com/match/basketball/cathay-life-x2EevSsN/taiyuan-IsTkMtOO/?mid=4hiD9JSG",
+    "score": {
+      "current": {
+        "home": 46,
+        "away": 69
+      },
+      "periods": {
+        "q1": {
+          "home": 16,
+          "away": 24
+        },
+        "q2": {
+          "home": 11,
+          "away": 17
+        },
+        "q3": {
+          "home": 17,
+          "away": 20
+        },
+        "q4": {
+          "home": 2,
+          "away": 8
+        }
+      },
+      "halves": {
+        "first_half": {
+          "home": 27,
+          "away": 41
+        },
+        "second_half": {
+          "home": 19,
+          "away": 28
+        }
+      }
+    }
+  }
+]
